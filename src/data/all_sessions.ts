@@ -1,5 +1,12 @@
 const sessions = [
   {
+    event: "Frontiers in DID",
+    repo: "https://github.com/Mixtape-Sessions/Frontiers-in-DID/",
+    eventbriteID: "719203335537",
+    startDate: "2023-10-17",
+    dates: "October 17th and 19th, 2023",
+  },
+  {
     event: "Causal Inference I",
     repo: "https://github.com/Mixtape-Sessions/Causal-Inference-1/",
     eventbriteID: "949865682827",
